@@ -59,7 +59,7 @@ def main():
         model_name,
         trust_remote_code=True,
         padding_side="left",
-        use_fast=False,
+        use_fast=True,
     )
     
     if tokenizer.pad_token is None:
